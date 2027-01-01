@@ -1,5 +1,7 @@
 # go-sensors/sensironsgp30
 
+> As of 2026-12-31, this library is no longer maintained on GitHub. Further development is continued at https://codeberg.org/go-sensors/sensironsgp30
+
 Go library for interacting with the [Sensiron SGP30][sensironsgp30] gas sensor for detecting volatile organic compounds (VOC).
 
 ## Quickstart
